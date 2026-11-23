@@ -1,0 +1,55 @@
+method,year,position,mechanism,scope,training_required,external_tools,code_url,paper_key,paper_url
+Text Shearing,2024,Seed,Data,Single,Yes,Yes,https://github.com/lyq312318224/MLLMs-Augmented,8,https://arxiv.org/abs/2311.18765
+CIT,2023,Seed,Data,Single,Yes,Yes,,hu2023ciem,https://arxiv.org/abs/2309.02301
+LRV-Instruction,2024,Seed,Data,Single,Yes,Yes,https://fuxiaoliu.github.io/LRV/,liu2024lrv,https://arxiv.org/abs/2306.14565
+HalluciDoctor,2024,Seed,Data,Single,Yes,Yes,https://github.com/Yuqifan1117/HalluciDoctor,yu2024hallucidoctor,https://arxiv.org/abs/2311.13614
+HACL,2024,Seed,Pref./data,Single,Yes,No,,14,https://arxiv.org/abs/2312.06968
+Fact-RLHF,2024,Seed,Pref./data,Single,Yes,No,https://llava-rlhf.github.io/,39,https://arxiv.org/abs/2309.14525
+RLHF-V,2024,Seed,Pref./data,Single,Yes,No,https://rlhf-v.github.io/,19,https://arxiv.org/abs/2312.00849
+HA-DPO,2025,Seed,Pref./data,Single,Yes,No,,27,https://arxiv.org/abs/2311.16839
+FDPO,2024,Seed,Pref./data,Single,Yes,No,,29,https://arxiv.org/abs/2308.06394
+Fact,2024,Seed,Data,Chain,Yes,Yes,,89,https://arxiv.org/abs/2404.11129
+RLAIF-V,2025,Seed,Pref./data,Single,Yes,Yes,https://github.com/RLHF-V/RLAIF-V,yu2025rlaifv,https://arxiv.org/abs/2405.17220
+V-DPO,2024,Seed,Pref./data,Single,Yes,Yes,https://github.com/YuxiXie/V-DPO,xie2024vdpo,https://arxiv.org/abs/2411.02712
+Antidote,2025,Seed,Data,Single,Yes,Yes,https://github.com/Wu0409/Antidote,11095051,https://arxiv.org/abs/2504.20468
+EMPO,2025,Seed,Pref./data,Single,Yes,Yes,,wu2025mitigating,https://arxiv.org/abs/2506.04039
+SENTINEL,2025,Seed,Pref./data,Chain,Yes,Yes,https://github.com/pspdada/SENTINEL,peng2025mitigating,https://arxiv.org/abs/2507.12455
+"VCI, diagnostic",2026,Seed,Context,Probe,N/A,Yes,https://github.com/zhexu-ustc/Causal-HalBench,xu2026causalhalbench,https://arxiv.org/abs/2511.10268
+CAS,2026,Seed,Residual/context,Single,No,No,https://arxiv.org/abs/2605.27993,wu2026cas,https://arxiv.org/abs/2605.27993
+COMM,2024,Path,Token,Single,Yes,No,,92,https://arxiv.org/abs/2310.08825
+MoF,2024,Path,Token,Single,Yes,No,,12,https://arxiv.org/abs/2401.06209
+FTBI,2026,Path,Token/context,Single,Yes,Yes,,22,https://arxiv.org/abs/2401.17981
+DualFocus,2024,Path,Context,Single,Yes,No,https://github.com/InternLM/InternLM-XComposer/blob/main/projects/DualFocus,34,https://arxiv.org/abs/2402.14767
+VTPrompt,2024,Path,Context,Single,No,Yes,https://github.com/jiangsongtao/VTprompt,93,https://arxiv.org/abs/2404.04514
+MAI,2025,Path,Attention,Single,No,No,,yang2025mitigating,https://openreview.net/forum?id=Bjq4W7P2Us
+ClearSight,2025,Path,Attention,Single,No,No,https://github.com/ustc-hyin/ClearSight,yin2025clearsight,https://arxiv.org/abs/2503.13107
+RUDDER,2026,Path,Residual,Single,No,No,https://arxiv.org/abs/2511.10292,zou2026rudder,https://arxiv.org/abs/2511.10292
+V-ITI,2025,Path,Residual,Single,Probe,No,https://arxiv.org/abs/2512.03542,sun2025viti,https://arxiv.org/abs/2512.03542
+REVIS,2026,Path,Residual,Single,No,No,https://arxiv.org/abs/2602.11824,wu2026revis,https://arxiv.org/abs/2602.11824
+ILVAD,2026,Path,Attention,Single,No,No,https://github.com/ytx-ML/ILVAD,xie2026ilvad,https://arxiv.org/abs/2605.20965
+SeeMe,2026,Path,Token,Single,No,No,https://arxiv.org/abs/2607.04163,tang2026seeme,https://arxiv.org/abs/2607.04163
+CausalLens,2026,Path,Attention/residual,Single,No,No,https://github.com/jijy20/CausalLens,ji2026causallens,https://scholar.google.com/scholar?q=CausalLens:+Sensitivity-Guided+Multi-Head+Causal+Intervention+for+Hallucination+Mitigation+in+Large+Vision-Language+Models
+OPERA,2024,Amp.,Logits/attention,Single,No,No,https://github.com/shikiw/OPERA,huang2024opera,https://arxiv.org/abs/2311.17911
+VCD,2024,Amp.,Logits,Single,No,No,https://github.com/lying2020/MLLM_VCD,leng2024visualcontrastive,https://arxiv.org/abs/2311.16922
+Pensieve,2024,Amp.,Logits,Single,No,No,https://github.com/DingchenYang99/Pensieve,yang2024pensieve,https://arxiv.org/abs/2403.14401
+HALC,2024,Amp.,Logits/beam search,Chain,No,Yes,https://github.com/BillChan226/HALC,chen2024halc,https://arxiv.org/abs/2403.00425
+M3ID,2024,Amp.,Logits,Single,No,No,https://openaccess.thecvf.com/content/CVPR2024/html/Favero_Multi-Modal_Hallucination_Control_by_Visual_Information_Grounding_CVPR_2024_paper.html,favero2024m3id,https://arxiv.org/abs/2403.14003
+Decoupling CD (DCD),2025,Amp.,Logits,Single,Yes,No,https://arxiv.org/abs/2504.08809,chen2025dcd,https://arxiv.org/abs/2504.08809
+MaskCD,2025,Amp.,Logits/attention,Single,No,No,https://github.com/Deng-Jingyuan/MaskCD,deng2025maskcd,https://arxiv.org/abs/2510.02790
+AVCD,2025,Amp.,Logits,Single,No,No,https://github.com/kaistmm/AVCD,jung2025avcd,https://arxiv.org/abs/2505.20862
+TruthPrInt,2025,Amp.,Residual,Single,Probe,No,https://openaccess.thecvf.com/content/ICCV2025/html/Duan_TruthPrInt_Mitigating_Large_Vision-Language_Models_Object_Hallucination_Via_Latent_Truthful-Guided_ICCV_2025_paper.html,duan2025truthprint,https://arxiv.org/abs/2503.10602
+DLC,2026,Amp.,Logits,Single,No,Yes,https://arxiv.org/abs/2506.21509,chen2025dlc,https://arxiv.org/abs/2506.21509
+ASD,2025,Amp.,Residual/logits,Single,Probe,No,https://aclanthology.org/2025.acl-long.634/,actsteering2025,https://doi.org/10.18653/v1/2025.acl-long.634
+DiVE,2026,Amp.,Logits/attention,Single,No,No,https://aclanthology.org/2026.acl-long.1742/,dive2026visual,https://doi.org/10.18653/v1/2026.acl-long.1742
+CFVI,2026,Amp.,Residual,Single,No,No,https://aclanthology.org/2026.emnlp-main.1161/,cao2026cfvi,https://doi.org/10.18653/v1/2026.emnlp-main.1161
+Woodpecker,2024,End.,Context,Chain,No,Yes,https://github.com/BradyFU/Woodpecker,16,https://arxiv.org/abs/2310.16045
+LURE,2024,End.,Context,Chain,Yes,No,https://github.com/YiyangZhou/LURE,20,https://arxiv.org/abs/2310.00754
+Volcano,2024,End.,Context,Chain,Yes,No,https://github.com/kaistAI/Volcano,98,https://arxiv.org/abs/2311.07362
+Pelican,2024,End.,Context,Chain,No,Yes,https://aclanthology.org/2024.emnlp-main.470/,sahu2024pelican,https://arxiv.org/abs/2407.02352
+HallE-Control,2024,Loop,Residual,Chain,Yes,No,https://github.com/bronyayang/HallE_Switch,zhai2024hallecontrol,https://arxiv.org/abs/2310.01779
+VIGC,2024,Loop,Context,Chain,Yes,No,https://opendatalab.github.io/VIGC/,wang2024vigc,https://arxiv.org/abs/2308.12714
+"Cantor, cross-cutting",2024,Loop,Context,Chain,No,No,https://ggg0919.github.io/cantor/,99,https://arxiv.org/abs/2404.16033
+EFUF,2024,Loop,Pref./data,Chain,Yes,Yes,,xing2024efuf,https://arxiv.org/abs/2402.09801
+RVD,2024,Loop,Logits/context,Chain,No,No,https://github.com/whongzhong/MMHalSnowball,zhong2024snowballing,https://arxiv.org/abs/2407.00569
+TVC,2025,Loop,Token/context,Chain,Yes,No,https://sun-hailong.github.io/projects/TVC,sun2025tvc,https://arxiv.org/abs/2503.13360
+ACT,2026,Loop,Attention/context,Chain,No,No,https://arxiv.org/abs/2604.00983,yan2026act,https://arxiv.org/abs/2604.00983

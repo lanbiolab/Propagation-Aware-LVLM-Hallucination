@@ -1,0 +1,73 @@
+name: Link Check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/*.md"
+      - ".github/workflows/link-check.yml"
+  pull_request:
+    paths:
+      - "**/*.md"
+      - ".github/workflows/link-check.yml"
+  schedule:
+    # Every Monday at 06:00 UTC
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  # Needed to open or comment on the link-check tracking issue.
+  issues: write
+
+concurrency:
+  group: link-check-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  markdown-links:
+    name: Check Markdown links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Run lychee on README and CONTRIBUTING
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # Report broken links in the job summary and markdown output file;
+          # the dedicated step below decides whether the run should fail.
+          fail: false
+          # Upstream lychee removed `--exclude-mail` in v0.19.0; e-mail
+          # addresses are skipped unless `--include-mail` is passed, so mail
+          # links are excluded by default here.
+          args: >-
+            --no-progress
+            --max-concurrency 8
+            --accept 200,206,403,429
+            ./README.md ./CONTRIBUTING.md
+
+      - name: Open or update the link-check issue
+        # Only on trusted events: PR runs from forks get a read-only token.
+        if: steps.lychee.outputs.exit_code != 0 && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          report="lychee/out.md"
+          existing="$(gh issue list --state open --search 'Link check report in:title' \
+            --limit 1 --json number --jq '.[0].number // empty')"
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body-file "$report"
+          else
+            gh issue create \
+              --title "Link check report" \
+              --body-file "$report"
+          fi
+
+      - name: Fail when broken links were found
+        if: steps.lychee.outputs.exit_code != 0
+        run: |
+          echo "::error::lychee found broken or unreachable links; see the job summary, lychee/out.md, and the link-check issue."
+          exit 1

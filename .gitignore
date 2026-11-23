@@ -1,0 +1,105 @@
+# ---------------------------------------------------------------------------
+# Awesome-LVLM-Hallucination - files that should never be committed
+# ---------------------------------------------------------------------------
+
+# OS junk
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.vim/
+.obsidian/
+.cursor/
+*.code-workspace
+
+# Node.js (README tooling, local scripts)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.pnpm-debug.log*
+package-lock.json.bak
+
+# Python (paper-number extraction / data scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.python-version
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# LaTeX build artifacts (survey source, if kept next to the repo)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.synctex(busy)
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+*.xdv
+*.bcf
+*.run.xml
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.ist
+*.loa
+
+# PDF output: figures under assets/ may be committed, stray PDFs may not
+*.pdf
+!assets/**/*.pdf
+!assets/*.pdf
+!docs/**/*.pdf
+
+# Local scratch space
+tmp/
+temp/
+scratch/
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# Secrets / local environment
+.env
+.env.*
+!.env.example
+
+# Build and coverage output
+dist/
+build/
+coverage/
+.cache/

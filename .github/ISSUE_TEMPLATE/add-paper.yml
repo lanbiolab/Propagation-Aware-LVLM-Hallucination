@@ -1,0 +1,96 @@
+name: Add a paper
+description: Suggest a paper, benchmark, dataset, or code repository for the list.
+title: "[Add Paper] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep this list complete! Please read
+        [CONTRIBUTING.md](https://github.com/YOUR_GITHUB_USERNAME/Awesome-LVLM-Hallucination/blob/main/CONTRIBUTING.md)
+        before submitting: it explains the taxonomy and the exact table row format.
+
+        Only suggest work that is **about hallucination in large vision-language models**
+        (diagnosis, analysis, propagation, evaluation, or mitigation) and that has a
+        **working link**. Peer-reviewed papers and arXiv preprints are both welcome;
+        unpublished drafts are not.
+
+  - type: input
+    id: paper-title
+    attributes:
+      label: Paper title
+      description: The exact title as it appears on the arXiv page, DOI page, or proceedings.
+      placeholder: "Evaluating Object Hallucination in Large Vision-Language Models"
+    validations:
+      required: true
+
+  - type: input
+    id: paper-url
+    attributes:
+      label: Paper URL
+      description: "A link that resolves: arXiv abstract page preferred, otherwise a DOI (https://doi.org/...) or publisher page."
+      placeholder: "https://arxiv.org/abs/2305.10355"
+    validations:
+      required: true
+
+  - type: input
+    id: venue
+    attributes:
+      label: Venue
+      description: "Short venue tag without the year: EMNLP, NeurIPS, ICML, CVPR, ICCV, ACL, Findings of ACL, TPAMI, arXiv (for preprint-only work)."
+      placeholder: "EMNLP"
+    validations:
+      required: true
+
+  - type: input
+    id: year
+    attributes:
+      label: Year
+      description: Four-digit year of publication (for arXiv preprints, the first public release).
+      placeholder: "2023"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: section
+    attributes:
+      label: Suggested section
+      description: Which part of the README's taxonomy does this work belong to? See CONTRIBUTING.md for what each section covers.
+      multiple: false
+      options:
+        - "1. Foundations: How Hallucination Enters the Pipeline"
+        - "2. Diagnostic Probes: Where Grounding Breaks"
+        - "3. Sources: What Seeds an Unsupported Claim"
+        - "4. Propagation Dynamics: How Evidence Is Lost"
+        - "5. Long-Form Propagation: When Errors Become Context"
+        - "6. Benchmarks and Metrics: What a Protocol Can Observe"
+        - "7. Mitigation: Where to Intervene"
+        - "8. Challenges and Future Directions"
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs
+      description: "1-3 sentences: what does the work contribute, and why does this section fit better than the alternatives?"
+      placeholder: "Introduces a polling-based probing evaluation for object hallucination and reports the first large-scale object-hallucination benchmark for LVLMs, so it belongs in the L1 endpoint benchmark group."
+    validations:
+      required: true
+
+  - type: input
+    id: secondary-links
+    attributes:
+      label: Code / project links (optional)
+      description: Optional code or project-page URLs, separated by commas. They will be added to the Links column.
+      placeholder: "https://github.com/RUCAIBox/POPE"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The primary link resolves and the title is written exactly as published.
+        - label: The entry is not already in the README (I searched the title and the arXiv ID).
+        - label: If this is a benchmark, I understand it also needs a row in the 6.5 Benchmark Observability Index.

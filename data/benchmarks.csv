@@ -1,0 +1,30 @@
+name,year,observability_level,modality,examination_target,public_artifact,code_url,paper_key,paper_url
+POPE,2023,L1,Image,"Object existence; random, popular, and adversarial negatives",yes,https://github.com/shiyixu45/POPE_v2,li2023pope,https://arxiv.org/abs/2305.10355
+CIEM,2023,L1,Image,"Object existence, properties, and actions",no,,hu2023ciem,https://arxiv.org/abs/2309.02301
+EMMA,2023,L1,Image,"Object existence, properties, actions, and placement",no,,30,https://arxiv.org/abs/2309.04041
+Merlim,2025,L1,Image,"Recognition, relations, counting, and edited images",yes,https://github.com/ojedaf/MERLIM,96,https://arxiv.org/abs/2312.02219
+MME,2025,L1,Image,Perception and cognition tasks,yes,https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation,33,https://arxiv.org/abs/2306.13394
+HallusionBench,2024,L1,Image,Visual dependence and parametric knowledge,yes,https://github.com/tianyilab/HallusionBench,43,https://arxiv.org/abs/2310.14566
+MM-SAP,2024,L1,Image,Answerability and perceptual self-awareness,yes,https://github.com/YHWmz/MM-SAP,47,https://arxiv.org/abs/2401.07529
+VHTest,2024,L1,Image,Synthesized visual hallucination cases,yes,https://github.com/wenhuang2000/VHTest,51,https://arxiv.org/abs/2402.14683
+CHAIR,2018,L1,Image,Unsupported objects in captions,yes,https://github.com/LisaAnne/Hallucination,54,https://arxiv.org/abs/1809.02156
+AMBER,2024,L1,Image,"Existence, attributes, relations, and caption objects",yes,https://github.com/junyangwang0410/AMBER,31,https://arxiv.org/abs/2311.07397
+MAD-Bench,2024,L1,Image,Responses to deceptive prompts,no,,qian2024madbench,https://arxiv.org/abs/2402.13220
+CorrelationQA,2024,L1,Image,Responses to misleading visual inputs,yes,https://github.com/MasaiahHan/CorrelationQA,han2024correlationqa,https://arxiv.org/abs/2402.03757
+Mementos,2024,L1,Image,Objects and events across image sequences,yes,https://github.com/umd-huanglab/Mementos,wang2024mementos,https://arxiv.org/abs/2401.10529
+UniHD,2024,L1,Image,Claim verification across image-to-text and text-to-image tasks,no,,50,https://arxiv.org/abs/2402.03190
+ROHE,2025,L1,Image,Recognition of digitally removed objects,no,,he2025rohe,https://doi.org/10.18653/v1/2025.naacl-long.349
+MMKC-Bench,2026,L1,Image,Multimodal knowledge conflicts,yes,https://github.com/MLLMKCBENCH/MLLMKC,jia2026mmkc,https://arxiv.org/abs/2505.19509
+ConflictVis,2025,L1,Image,Commonsense-level vision--knowledge conflicts,yes,https://github.com/xyliu-cs/ConflictVIS,liu2024insight,https://arxiv.org/abs/2410.08145
+PhD,2025,L1,Image,Recognition tasks and adversarial questioning modes,yes,https://github.com/jiazhen-code/PhD,liu2025phd,https://arxiv.org/abs/2403.11116
+FIHA,2025,L1,Image,"Object, attribute, and relation questions from scene graphs",yes,https://github.com/confidentzzzs/FIHA,yan2025fiha,https://doi.org/10.18653/v1/2025.findings-acl.622
+Bi-Eval,2026,L1,Image,Human--model bidirectional caption comparison,no,https://openreview.net/pdf?id=mWJ0EBxCqc,katari2026seebothways,https://openreview.net/forum?id=PkYpQohQH9
+PRE-HAL,2025,L1,Image,Perception and reasoning cases; evidential conflict,yes,https://github.com/HT86159/Evidential-Conflict,huang2025visual,https://arxiv.org/abs/2506.19513
+ARGUS,2025,L1,Video,Hallucinations and omissions in video descriptions,yes,https://github.com/JARVVVIS/argus,rawal2025argus,https://arxiv.org/abs/2506.07371
+VidHalluc,2025,L1,Video,"Action, temporal-order, and transition errors",yes,https://people-robots.github.io/vidhalluc,li2025vidhalluc,https://arxiv.org/abs/2412.03735
+SHALE,2025,L1,Image,Faithfulness and factuality under fine-grained perturbations,yes,https://github.com/BeiiiY/SHALE,yan2025shale,https://arxiv.org/abs/2508.09584
+AVHBench,2025,L1,Audio-Visual,Hallucination under joint audio--visual evidence,yes,https://github.com/kaist-ami/AVHBench,kim2025avhbench,https://arxiv.org/abs/2410.18325
+GenCeption,2025,L2,Image,Semantic consistency across generation cycles,yes,https://github.com/EQTPartners/GenCeption,cao2024genception,https://arxiv.org/abs/2402.14973
+MIRAGE,2025,L2,Image,"Final answers, intermediate steps, and reasoning chains",yes,https://proceedings.neurips.cc/paper_files/paper/2025/hash/b238324b309da12c7446d92c14db9f7e-Abstract-Conference.html,dong2025mirage,https://arxiv.org/abs/2505.24238
+MHALO,2025,L3,Image,Token-level detection across twelve hallucination types,yes,https://aclanthology.org/2025.findings-acl.478/,cai2025mhalo,https://doi.org/10.18653/v1/2025.findings-acl.478
+HalLoc,2025,L3,Image,Token-level localization with graded confidence,yes,https://github.com/dbsltm/cvpr25_halloc,park2025halloc,https://arxiv.org/abs/2506.10286
