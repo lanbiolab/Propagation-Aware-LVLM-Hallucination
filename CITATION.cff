@@ -8,15 +8,14 @@
 # GitHub's "Cite this repository" button will therefore offer the survey
 # citation first.
 #
-# TODO(maintainers): the public GitHub URL is not final yet, so
-# "repository-code" is intentionally omitted. Add it once the repository is
-# published, for example:
-#   repository-code: "https://github.com/lanbiolab/Propagation-Aware-LVLM-Hallucination"
+# The repository is published under the lab account:
+#   https://github.com/lanbiolab/Propagation-Aware-LVLM-Hallucination
 cff-version: 1.2.0
 message: >-
   If you use this reading list or the companion survey, please cite the survey
   using the metadata from 'preferred-citation'.
 title: "Hallucination in Large Vision-Language Models: A Propagation-Aware Survey"
+repository-code: "https://github.com/lanbiolab/Propagation-Aware-LVLM-Hallucination"
 type: software
 date-released: "2026-11-23"
 abstract: >-
