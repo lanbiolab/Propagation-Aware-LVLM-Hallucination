@@ -45,7 +45,7 @@ _Diagnosis, evaluation, and mitigation, in order: the research timeline behind t
 - 🧩 [3. Sources](#3-sources)
 - 🌊 [4. Propagation Dynamics](#4-propagation-dynamics)
 - 📜 [5. Long-Form Propagation](#5-long-form-propagation)
-- 📊 [6. Benchmarks & Metrics](#6-benchmarks-metrics)
+- 📊 [6. Benchmarks & Metrics](#6-benchmarks--metrics)
 - 🛠️ [7. Mitigation](#7-mitigation)
 - 📚 [8. Related Surveys](#8-related-surveys)
 - 🚧 [9. Open Challenges](#9-open-challenges)
