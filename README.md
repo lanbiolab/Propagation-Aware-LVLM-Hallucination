@@ -7,7 +7,6 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 ![Papers](https://img.shields.io/badge/159-papers-blue)
 ![Benchmarks](https://img.shields.io/badge/29-benchmarks-orange)
 ![Methods](https://img.shields.io/badge/54-mitigation%20methods-purple)
@@ -49,7 +48,6 @@ _Diagnosis, evaluation, and mitigation, in order: the research timeline behind t
 - 🛠️ [7. Mitigation](#7-mitigation)
 - 📚 [8. Related Surveys](#8-related-surveys)
 - 🚧 [9. Open Challenges](#9-open-challenges)
-- 🤝 [Contributing](#contributing)
 - 📖 [Citation](#citation)
 
 ## 🌟 Must-Read Papers
@@ -360,16 +358,6 @@ Fifteen surveys cover adjacent scopes; none traces a claim across seeding, repre
 - **Governing synthetic data loops.** Track provenance of synthetic captions, detectors, and preference pairs so verifier errors do not re-enter post-training as authoritative targets.
 - **Standardized process-level evaluation.** Connect L1, L2, and L3 on matched instances, with joint hallucination–coverage reporting, fixed decoding settings, human-audited judges, and refreshed splits.
 - **Propagation-resilient deployment.** Add verifiable visual checkpoints before irreversible agent actions, and audit provenance separating observed facts from parametric inference.
-
-## Contributing
-
-Pull requests and issues are welcome — add a paper, fix a link, correct a venue. Keep the row format used by the table you edit:
-
-~~~
-| Topic | **Paper title** | Venue | Year |
-~~~
-
-place the entry in the part and topic where the survey discusses it, and verify that every link resolves.
 
 ## Citation
 
