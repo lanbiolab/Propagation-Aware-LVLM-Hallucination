@@ -57,14 +57,14 @@ body:
       description: Which part of the README's taxonomy does this work belong to? See CONTRIBUTING.md for what each section covers.
       multiple: false
       options:
-        - "1. Foundations: How Hallucination Enters the Pipeline"
-        - "2. Diagnostic Probes: Where Grounding Breaks"
-        - "3. Sources: What Seeds an Unsupported Claim"
-        - "4. Propagation Dynamics: How Evidence Is Lost"
-        - "5. Long-Form Propagation: When Errors Become Context"
-        - "6. Benchmarks and Metrics: What a Protocol Can Observe"
-        - "7. Mitigation: Where to Intervene"
-        - "8. Challenges and Future Directions"
+        - "1. Foundations"
+        - "2. Diagnostic Probes"
+        - "3. Sources of Hallucination"
+        - "4. Propagation Dynamics"
+        - "5. Long-Form Propagation"
+        - "6. Benchmarks and Metrics (6.1 index / 6.2 papers)"
+        - "7. Mitigation (7.1 matrix / 7.3 analyses)"
+        - "8. Related Surveys"
     validations:
       required: true
 

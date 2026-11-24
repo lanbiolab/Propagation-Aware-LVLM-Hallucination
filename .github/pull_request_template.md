@@ -1,7 +1,7 @@
 <!--
 Thanks for contributing! Keep this change focused on one topic, and read
 CONTRIBUTING.md before opening the PR: it defines the taxonomy and the exact
-row format required by the README tables.
+row formats used by the README tables.
 -->
 
 ## Summary
@@ -10,22 +10,17 @@ row format required by the README tables.
 
 ## Type of change
 
-- [ ] Add paper(s) to an existing part / subsection
-- [ ] Add benchmark(s) to the 6.5 Benchmark Observability Index (and 6.1-6.3 as a paper row)
-- [ ] Add a toolkit or companion list to Part 9
+- [ ] Add a paper to a part (1–6 or 7.3)
+- [ ] Add a benchmark to the 6.1 observability index
+- [ ] Add a method to the 7.1 mitigation matrix
 - [ ] Fix metadata (venue, year, link, title, typo)
 - [ ] Other (please describe):
 
 ## Checklist
 
-- [ ] I chose the correct section using the taxonomy table in `CONTRIBUTING.md`
-- [ ] Every new row follows the required format: `| **[Title](link)** | Venue | Year | Links |`
-- [ ] The venue is a short tag without a year (e.g. `EMNLP`, `CVPR`, `arXiv`) and the year is a 4-digit number
+- [ ] The correct part and topic number were chosen (see the taxonomy table in `CONTRIBUTING.md`)
+- [ ] The row matches the target table format — paper, benchmark, or method
+- [ ] The venue is a short tag without a year (e.g. `EMNLP`, `CVPR`, `arXiv`) and the year has four digits
 - [ ] The primary link resolves and points to the paper's landing page (arXiv abstract preferred)
 - [ ] The entry is not already in `README.md` (searched both the title and the arXiv ID)
-- [ ] For benchmarks: the 6.5 row and `data/benchmarks.csv` were updated in the same PR
-- [ ] No unrelated edits (one PR = one topic, no reformatting of untouched tables)
-
-## Additional notes
-
-<!-- Anything reviewers should know: related issues, why the venue/year is right, duplicate risk, etc. -->
+- [ ] Only the intended rows changed in `git diff`

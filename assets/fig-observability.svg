@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="300" viewBox="0 0 1240 300" role="img" aria-label="Three observability levels for hallucination evaluation: L1 endpoint, L2 process, L3 localization">
+  <rect width="1240" height="300" fill="#ffffff"/>
+  <text x="620" y="34" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#0f172a">What a hallucination protocol can observe</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <g>
+      <rect x="40" y="64" width="360" height="196" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+      <rect x="64" y="84" width="74" height="30" rx="15" fill="#2563eb"/>
+      <text x="101" y="104" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">L1</text>
+      <text x="152" y="104" font-size="16" font-weight="600" fill="#0f172a">Endpoint</text>
+      <text x="64" y="140" font-size="13" fill="#334155">Scores the completed answer or</text>
+      <text x="64" y="160" font-size="13" fill="#334155">description against the image.</text>
+      <rect x="64" y="180" width="312" height="56" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+      <rect x="80" y="198" width="88" height="10" rx="5" fill="#cbd5e1"/>
+      <rect x="80" y="216" width="210" height="10" rx="5" fill="#e2e8f0"/>
+      <text x="300" y="212" font-size="13" fill="#2563eb">answer</text>
+    </g>
+    <g>
+      <rect x="440" y="64" width="360" height="196" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+      <rect x="464" y="84" width="74" height="30" rx="15" fill="#0891b2"/>
+      <text x="501" y="104" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">L2</text>
+      <text x="552" y="104" font-size="16" font-weight="600" fill="#0f172a">Process</text>
+      <text x="464" y="140" font-size="13" fill="#334155">Inspects intermediate steps, chains,</text>
+      <text x="464" y="160" font-size="13" fill="#334155">or repeated generation cycles.</text>
+      <g>
+        <rect x="464" y="190" width="64" height="34" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+        <rect x="548" y="190" width="64" height="34" rx="8" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+        <rect x="632" y="190" width="64" height="34" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+        <rect x="716" y="190" width="64" height="34" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+        <path d="M 532 207 L 544 207" stroke="#94a3b8" stroke-width="2"/>
+        <path d="M 616 207 L 628 207" stroke="#94a3b8" stroke-width="2"/>
+        <path d="M 700 207 L 712 207" stroke="#94a3b8" stroke-width="2"/>
+      </g>
+    </g>
+    <g>
+      <rect x="840" y="64" width="360" height="196" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+      <rect x="864" y="84" width="74" height="30" rx="15" fill="#7c3aed"/>
+      <text x="901" y="104" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">L3</text>
+      <text x="952" y="104" font-size="16" font-weight="600" fill="#0f172a">Localization</text>
+      <text x="864" y="140" font-size="13" fill="#334155">Marks the unsupported tokens, spans,</text>
+      <text x="864" y="160" font-size="13" fill="#334155">objects, or regions, with confidence.</text>
+      <g>
+        <rect x="864" y="190" width="52" height="32" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+        <rect x="922" y="190" width="52" height="32" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+        <rect x="980" y="190" width="52" height="32" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+        <rect x="1038" y="190" width="52" height="32" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+        <rect x="1096" y="190" width="52" height="32" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+      </g>
+    </g>
+  </g>
+</svg>
