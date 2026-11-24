@@ -1,13 +1,13 @@
 <div align="center">
 
-# Propagation-Aware LVLM Hallucination
+# 🧠 Propagation-Aware LVLM Hallucination
 
 **From prior seeding to long-range cascading — a reading list of papers, benchmarks, and mitigation methods**
 **for hallucination in large vision-language models (LVLMs)**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 ![Papers](https://img.shields.io/badge/159-papers-blue)
 ![Benchmarks](https://img.shields.io/badge/29-benchmarks-orange)
 ![Methods](https://img.shields.io/badge/54-mitigation%20methods-purple)
@@ -19,7 +19,7 @@ Companion to the survey **Hallucination in Large Vision-Language Models: A Propa
 
 </div>
 
-> **News:** repository created (2026-11), with the benchmark observability index and the mitigation matrix. The survey is under review at *ACM Computing Surveys*.
+> 📢 **News:** repository created (2026-11), with the benchmark observability index and the mitigation matrix. The survey is under review at *ACM Computing Surveys*.
 
 ## Overview
 
@@ -29,34 +29,30 @@ Seven parts follow that path — foundations, probes, sources, dynamics, long-fo
 
 | Stage | What happens | Where it is studied |
 | :-- | :-- | :-- |
-| **1. Prior seeding** | Priors, instruction bias, and data co-occurrence favour an unsupported candidate | Part 3 |
-| **2. Representation failure** | Visual evidence is diluted, misaligned, or drowned by distractors in the decoder | Parts 2, 4 |
-| **3. Decoding amplification** | Candidate ranking picks an unsupported continuation even when a grounded one exists | Part 4 |
-| **4. Long-range cascading** | Unsupported text becomes context and is reused across steps, turns, and modalities | Part 5 |
+| 🌱 **1. Prior seeding** | Priors, instruction bias, and data co-occurrence favour an unsupported candidate | Part 3 |
+| 🧩 **2. Representation failure** | Visual evidence is diluted, misaligned, or drowned by distractors in the decoder | Parts 2, 4 |
+| ⚡ **3. Decoding amplification** | Candidate ranking picks an unsupported continuation even when a grounded one exists | Part 4 |
+| 🌊 **4. Long-range cascading** | Unsupported text becomes context and is reused across steps, turns, and modalities | Part 5 |
 
 ![Timeline of representative studies](assets/timeline.png)
 
 _Diagnosis, evaluation, and mitigation, in order: the research timeline behind this list._
 
-![Intervention positions](assets/fig-interventions.svg)
-
-_The five intervention positions used in the mitigation matrix._
-
 ## Contents
 
-- [1. Foundations](#1-foundations)
-- [2. Diagnostic Probes](#2-diagnostic-probes)
-- [3. Sources](#3-sources)
-- [4. Propagation Dynamics](#4-propagation-dynamics)
-- [5. Long-Form Propagation](#5-long-form-propagation)
-- [6. Benchmarks & Metrics](#6-benchmarks-metrics)
-- [7. Mitigation](#7-mitigation)
-- [8. Related Surveys](#8-related-surveys)
-- [9. Open Challenges](#9-open-challenges)
-- [Contributing](#contributing)
-- [Citation](#citation)
+- 🧭 [1. Foundations](#1-foundations)
+- 🔬 [2. Diagnostic Probes](#2-diagnostic-probes)
+- 🧩 [3. Sources](#3-sources)
+- 🌊 [4. Propagation Dynamics](#4-propagation-dynamics)
+- 📜 [5. Long-Form Propagation](#5-long-form-propagation)
+- 📊 [6. Benchmarks & Metrics](#6-benchmarks-metrics)
+- 🛠️ [7. Mitigation](#7-mitigation)
+- 📚 [8. Related Surveys](#8-related-surveys)
+- 🚧 [9. Open Challenges](#9-open-challenges)
+- 🤝 [Contributing](#contributing)
+- 📖 [Citation](#citation)
 
-## Must-Read Papers
+## 🌟 Must-Read Papers
 
 | Paper | Venue | Year | Why it matters |
 | :-- | :--: | :--: | :-- |
@@ -73,9 +69,9 @@ _The five intervention positions used in the mitigation matrix._
 
 ## 1. Foundations
 
-How a visual encoder, a cross-modal interface, and an autoregressive decoder pass visual evidence into each generated token — and why a static error taxonomy is not enough.
+🧭 How a visual encoder, a cross-modal interface, and an autoregressive decoder pass visual evidence into each generated token — and why a static error taxonomy is not enough.
 
-| Topic | Paper | Venue | Year |
+| 🗂️ Topic | 📄 Paper | 🏷️ Venue | 📅 Year |
 | :-- | :-- | :--: | :--: |
 | 1.1 Architecture | **[BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models](https://arxiv.org/abs/2301.12597)** | ICML | 2023 |
 | 1.1 Architecture | **[Flamingo: A Visual Language Model for Few-Shot Learning](https://arxiv.org/abs/2204.14198)** | NeurIPS | 2022 |
@@ -92,13 +88,13 @@ _12 papers cited here; the 10 most frequently discussed are shown. The complete 
 
 ## 2. Diagnostic Probes
 
-Probes isolate the conditions under which grounding fails: they remove visual evidence, read decoder internals, track successive decisions, or run controlled counterfactuals.
+🔬 Probes isolate the conditions under which grounding fails: they remove visual evidence, read decoder internals, track successive decisions, or run controlled counterfactuals.
 
 ![Diagnostic Probes figure](assets/probing.png)
 
 _Probe families across inputs, decoder layers, generation steps, and behaviour._
 
-| Topic | Paper | Venue | Year |
+| 🗂️ Topic | 📄 Paper | 🏷️ Venue | 📅 Year |
 | :-- | :-- | :--: | :--: |
 | 2.1 Input probes | **[CRoPS: A Training-Free Hallucination Mitigation Framework for Vision-Language Models](https://arxiv.org/abs/2601.00659)** | TMLR | 2026 |
 | 2.1 Input probes | **[See What You Are Told: Visual Attention Sink in Large Multimodal Models](https://arxiv.org/abs/2503.03321)** | ICLR | 2025 |
@@ -115,9 +111,9 @@ _15 papers cited here; the 10 most frequently discussed are shown. The complete 
 
 ## 3. Sources
 
-Where unsupported content is seeded: language priors and instruction bias, conflicts between knowledge sources, caption bias and co-occurrence, and failures that survive the visual-neglect explanation.
+🧩 Where unsupported content is seeded: language priors and instruction bias, conflicts between knowledge sources, caption bias and co-occurrence, and failures that survive the visual-neglect explanation.
 
-| Topic | Paper | Venue | Year |
+| 🗂️ Topic | 📄 Paper | 🏷️ Venue | 📅 Year |
 | :-- | :-- | :--: | :--: |
 | 3.1 Language priors | **[Instruction Lens Score: Your Instruction Contributes a Powerful Object Hallucination Detector for Multimodal Large Language Models](https://arxiv.org/abs/2605.12258)** | ICML | 2026 |
 | 3.1 Language priors | **[NoLan: Mitigating Object Hallucinations in Large Vision-Language Models via Dynamic Suppression of Language Priors](https://arxiv.org/abs/2602.22144)** | arXiv | 2026 |
@@ -134,13 +130,13 @@ _17 papers cited here; the 10 most frequently discussed are shown. The complete 
 
 ## 4. Propagation Dynamics
 
-Once a preference is seeded, generation can amplify it: visual evidence attenuates, redundant tokens compete for attention, and decoding can rank an unsupported continuation above a grounded one.
+🌊 Once a preference is seeded, generation can amplify it: visual evidence attenuates, redundant tokens compete for attention, and decoding can rank an unsupported continuation above a grounded one.
 
 ![Propagation Dynamics figure](assets/propagation.png)
 
 _Signal attenuation, representation interference, and decoding amplification._
 
-| Topic | Paper | Venue | Year |
+| 🗂️ Topic | 📄 Paper | 🏷️ Venue | 📅 Year |
 | :-- | :-- | :--: | :--: |
 | 4.1 Attenuation | **[More Thought, Less Accuracy? On the Dual Nature of Reasoning in Vision-Language Models](https://arxiv.org/abs/2509.25848)** | ICLR | 2026 |
 | 4.1 Attenuation | **[Revisit What You See: Revealing Visual Semantics in Vision Tokens to Guide LVLM Decoding](https://arxiv.org/abs/2506.09522)** | ACL | 2026 |
@@ -154,9 +150,9 @@ _Signal attenuation, representation interference, and decoding amplification._
 
 ## 5. Long-Form Propagation
 
-Earlier outputs become the evidence later outputs rely on — across reasoning chains, dialogue turns, video timelines, and competing modalities.
+📜 Earlier outputs become the evidence later outputs rely on — across reasoning chains, dialogue turns, video timelines, and competing modalities.
 
-| Topic | Paper | Venue | Year |
+| 🗂️ Topic | 📄 Paper | 🏷️ Venue | 📅 Year |
 | :-- | :-- | :--: | :--: |
 | 5.1 Visual forgetting | **[ACT Now: Preempting LVLM Hallucinations via Adaptive Context Integration](https://arxiv.org/abs/2604.00983)** | arXiv | 2026 |
 | 5.1 Visual forgetting | **[Mitigating Visual Forgetting via Take-along Visual Conditioning for Multi-modal Long CoT Reasoning](https://arxiv.org/abs/2503.13360)** | ACL | 2025 |
@@ -173,17 +169,13 @@ _11 papers cited here; the 10 most frequently discussed are shown. The complete 
 
 ## 6. Benchmarks & Metrics
 
-Evaluation organized by observability: **L1** endpoint scoring, **L2** process observation, and **L3** fine-grained localization, complemented by work on metric reliability, judges, and contamination.
-
-![Benchmarks & Metrics figure](assets/fig-observability.svg)
-
-_Evaluation by observability: L1 endpoint, L2 process, L3 localization._
+📊 Evaluation organized by observability: **L1** endpoint scoring, **L2** process observation, and **L3** fine-grained localization, complemented by work on metric reliability, judges, and contamination.
 
 ### 6.1 Benchmark Observability Index
 
 29 benchmarks grouped by what a protocol can inspect.
 
-| Benchmark | Year | Level | Modality | What it examines | Code |
+| 🧪 Benchmark | 📅 Year | 🎯 Level | 🖼️ Modality | 🔎 What it examines | 💻 Code |
 | :-- | :--: | :--: | :--: | :-- | :--: |
 | **[POPE](https://arxiv.org/abs/2305.10355)** | 2023 | L1 | Image | Object existence; random, popular, and adversarial negatives | [code](https://github.com/shiyixu45/POPE_v2) |
 | **[CIEM](https://arxiv.org/abs/2309.02301)** | 2023 | L1 | Image | Object existence, properties, and actions | — |
@@ -217,7 +209,7 @@ _Evaluation by observability: L1 endpoint, L2 process, L3 localization._
 
 ### 6.2 Metrics, Judges, and Reliability
 
-| Topic | Paper | Venue | Year |
+| 🗂️ Topic | 📄 Paper | 🏷️ Venue | 📅 Year |
 | :-- | :-- | :--: | :--: |
 | 6.1 Endpoint (L1) | **[FREAK: A Fine-grained Hallucination Evaluation Benchmark for Advanced MLLMs](https://arxiv.org/abs/2603.19765)** | ICLR | 2026 |
 | 6.1 Endpoint (L1) | **[Negative Object Presence Evaluation (NOPE) to Measure Object Hallucination in Vision-Language Models](https://arxiv.org/abs/2310.05338)** | ALVR | 2024 |
@@ -232,7 +224,7 @@ _45 papers cited here; the 8 most frequently discussed are shown. The complete l
 
 ## 7. Mitigation
 
-Every method is described by where it acts (**position**), what it changes (**mechanism**), and whether it covers linked steps (**scope**). Methods appear in the master table; analyses of intervention design are listed below it.
+🛠️ Every method is described by where it acts (**position**), what it changes (**mechanism**), and whether it covers linked steps (**scope**). Methods appear in the master table; analyses of intervention design are listed below it.
 
 ![Mitigation figure](assets/mitigation.png)
 
@@ -242,7 +234,7 @@ _Intervention positions along the propagation chain._
 
 All 54 methods, described by intervention position, mechanism, and scope.
 
-| Method | Year | Position | Mechanism | Scope | Code |
+| 🛠️ Method | 📅 Year | 📍 Position | ⚙️ Mechanism | 🔭 Scope | 💻 Code |
 | :-- | :--: | :--: | :-- | :--: | :--: |
 | **[Text Shearing](https://arxiv.org/abs/2311.18765)** | 2024 | Seed | Data | Single | [code](https://github.com/lyq312318224/MLLMs-Augmented) |
 | **[CIT](https://arxiv.org/abs/2309.02301)** | 2023 | Seed | Data | Single | — |
@@ -303,7 +295,7 @@ All 54 methods, described by intervention position, mechanism, and scope.
 
 Reported on LLaVA-1.5-7B; *a → b* denotes before and after the intervention. POPE and MME are higher-is-better; CHAIR and AMBER-CHAIR lower-is-better.
 
-| Method | Year | POPE | CHAIR_S | CHAIR_I | AMBER CHAIR | MME |
+| ⚙️ Method | 📅 Year | 📈 POPE | 📉 CHAIR_S | 📉 CHAIR_I | 📉 AMBER | 📈 MME |
 | :-- | :--: | :--: | :--: | :--: | :--: | :-- |
 | **[Vanilla](https://arxiv.org/abs/2510.02790)** | — | 77.10 | 50.20 | 15.40 | 9.2 | 535.00 (Hallucination subset) |
 | **[HA-DPO](https://arxiv.org/abs/2311.16839)** | 2025 | 81.75→82.54 | — | — | — | 1510.74→1502.58 (Perception) |
@@ -325,7 +317,7 @@ Reported on LLaVA-1.5-7B; *a → b* denotes before and after the intervention. P
 
 ### 7.3 Intervention Design and Analyses
 
-| Topic | Paper | Venue | Year |
+| 🗂️ Topic | 📄 Paper | 🏷️ Venue | 📅 Year |
 | :-- | :-- | :--: | :--: |
 | 7.1 Training-stage | **[Global Context or Local Detail? Adaptive Visual Grounding for Hallucination Mitigation](https://arxiv.org/abs/2604.24396)** | Findings of ACL | 2026 |
 | 7.1 Training-stage | **[Visual Evidence Prompting Mitigates Hallucinations in Large Vision-Language Models](https://doi.org/10.18653/v1/2025.acl-long.205)** | ACL | 2025 |
@@ -340,7 +332,7 @@ _11 papers cited here; the 6 most frequently discussed are shown. The complete l
 
 Fifteen surveys cover adjacent scopes; none traces a claim across seeding, representation failure, decoding amplification, and long-range cascading while also organizing benchmarks by observability and interventions by position.
 
-| Survey | Year | Scope | Focus |
+| 📚 Survey | 📅 Year | 🔭 Scope | 🎯 Focus |
 | :-- | :--: | :-- | :-- |
 | **[Liu et al.](https://arxiv.org/abs/2402.00253)** | 2024 | Image-to-text LVLMs | Reviews object, attribute, and relation errors; traces causes to data, vision encoding, alignment, and the LLM. |
 | **[Bai et al.](https://arxiv.org/abs/2404.18930)** | 2024 | Image-to-text LVLMs | Organizes causes and corresponding mitigations by data, model, training, and inference. |
@@ -371,7 +363,7 @@ Fifteen surveys cover adjacent scopes; none traces a claim across seeding, repre
 
 ## Contributing
 
-Pull requests are welcome: add a paper, fix a link, correct a venue. Read [CONTRIBUTING.md](CONTRIBUTING.md) first; in short, keep the row format
+Pull requests and issues are welcome — add a paper, fix a link, correct a venue. Keep the row format used by the table you edit:
 
 ~~~
 | Topic | **Paper title** | Venue | Year |

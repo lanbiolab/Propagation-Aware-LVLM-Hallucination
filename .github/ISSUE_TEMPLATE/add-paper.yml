@@ -5,9 +5,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping keep this list complete! Please read
-        [CONTRIBUTING.md](https://github.com/lanbiolab/Propagation-Aware-LVLM-Hallucination/blob/main/CONTRIBUTING.md)
-        before submitting: it explains the taxonomy and the exact table row format.
+        Thanks for helping keep this list complete! Check the README table you are
+        adding to, then fill in the fields below.
 
         Only suggest work that is **about hallucination in large vision-language models**
         (diagnosis, analysis, propagation, evaluation, or mitigation) and that has a
@@ -54,7 +53,7 @@ body:
     id: section
     attributes:
       label: Suggested section
-      description: Which part of the README's taxonomy does this work belong to? See CONTRIBUTING.md for what each section covers.
+      description: Which part of the README's taxonomy does this work belong to? Pick the part where the work belongs.
       multiple: false
       options:
         - "1. Foundations"
