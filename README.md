@@ -19,7 +19,7 @@ Companion to the survey **Hallucination in Large Vision-Language Models: A Propa
 
 </div>
 
-> **News** : repository created (2026-11); benchmarks index and mitigation table added. The survey is under review at *ACM Computing Surveys*.
+> **News:** repository created (2026-11), with the benchmark observability index and the mitigation matrix. The survey is under review at *ACM Computing Surveys*.
 
 ## Overview
 
