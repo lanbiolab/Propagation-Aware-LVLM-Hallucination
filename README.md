@@ -1,9 +1,9 @@
 <div align="center">
 
-# Awesome LVLM Hallucination
+# Propagation-Aware LVLM Hallucination
 
-**A propagation-aware reading list of papers, probes, benchmarks, and mitigation methods**
-**for hallucination in large vision-language models (LVLMs)**
+**From prior seeding to long-range cascading — a curated reading list of papers, probes,**
+**benchmarks, and mitigation methods for hallucination in large vision-language models (LVLMs)**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -34,6 +34,8 @@ Companion repository to the survey **Hallucination in Large Vision-Language Mode
 
 Research on LVLM hallucination has expanded quickly, but the findings are scattered across failure causes, model components, and evaluation protocols. A benchmark may report a large gain from an intervention that acts at one point in the pipeline while leaving errors inherited from earlier steps untouched. Reading lists that group papers by "causes" or "methods" alone cannot make that difference visible.
 
+The name states the survey's central claim: hallucination is not a static error to be scored at the end of generation, but a signal that propagates from prior seeding, through representation failure and decoding amplification, into long-range cascading. Most existing lists are organized by *cause* or *method*; this one is organized by *where in that pathway* a claim goes wrong — which is why an intervention can look effective on one benchmark and useless on the next.
+
 This repository organizes the literature around a single question: **where does visual grounding break, and how does an unsupported claim travel from that point to the final response?** That framing yields a four-stage framework and two practical index dimensions: the stage at which an intervention acts, and the observability level at which a benchmark measures its effect.
 
 ![Timeline of representative studies](assets/fig02-research-timeline.png)
@@ -58,6 +60,7 @@ This repository organizes the literature around a single question: **where does 
 ### How to use this list
 
 - Read **[Start Here](#start-here-landmark-papers)** for the minimum set of papers behind every result in the survey.
+- The four-stage framework (seeding → representation → amplification → cascading) is the organizing principle of Parts 1–8; the intervention positions in Part 7 (*seed / path / amplification / endpoint / loop*) mirror it.
 - Browse **Parts 1–8** for the full index, grouped exactly as the survey is organized; each subsection ends with a table of the papers cited there.
 - Use **Part 6** if you want a benchmark or dataset, and **Part 7** if you need an intervention: both contain master comparison tables in addition to the paper lists.
 - Check **[10. Related Surveys](#10-related-surveys)** before claiming a gap in the literature — fifteen surveys cover adjacent scopes, and the table records what each one does not compare.
@@ -866,7 +869,7 @@ Every benchmark in [6.5](#65-benchmark-observability-index) that ships a public 
 ### 9.4 Repository Layout
 
 ~~~
-Awesome-LVLM-Hallucination/
+Propagation-Aware-LVLM-Hallucination/
 ├── README.md                  # this list
 ├── CONTRIBUTING.md            # how to add a paper
 ├── CITATION.cff               # machine-readable citation
@@ -934,7 +937,7 @@ If this repository or the survey is useful in your work, please cite:
   author  = {Guo, Yinghao and Lan, Wei and Chen, Wenyi and Chen, Qingfeng and Zhang, Shichao and Pan, Shirui and Zhou, Huiyu and Pan, Yi},
   journal = {ACM Computing Surveys (under review)},
   year    = {2026},
-  note    = {Companion repository: https://github.com/YOUR_GITHUB_USERNAME/Awesome-LVLM-Hallucination}
+  note    = {Companion repository: https://github.com/YOUR_GITHUB_USERNAME/Propagation-Aware-LVLM-Hallucination}
 }
 ~~~
 
@@ -946,7 +949,7 @@ This repository indexes work by the many authors of the cited papers. The survey
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=YOUR_GITHUB_USERNAME/Awesome-LVLM-Hallucination&type=Date)](https://star-history.com/#YOUR_GITHUB_USERNAME/Awesome-LVLM-Hallucination&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=YOUR_GITHUB_USERNAME/Propagation-Aware-LVLM-Hallucination&type=Date)](https://star-history.com/#YOUR_GITHUB_USERNAME/Propagation-Aware-LVLM-Hallucination&Date)
 
 ## License
 
