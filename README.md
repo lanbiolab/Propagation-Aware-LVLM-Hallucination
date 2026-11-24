@@ -13,7 +13,8 @@
 ![Methods](https://img.shields.io/badge/54-mitigation%20methods-purple)
 ![Surveys](https://img.shields.io/badge/15-related%20surveys-lightgrey)
 
-Companion repository to the survey **Hallucination in Large Vision-Language Models: A Propagation-Aware Survey**
+Companion repository to the survey **Hallucination in Large Vision-Language Models: A Propagation-Aware Survey**  
+Repository: https://github.com/lanbiolab/Propagation-Aware-LVLM-Hallucination
 
 ![Propagation-aware framework](assets/fig03-propagation-framework.png)
 
@@ -937,7 +938,7 @@ If this repository or the survey is useful in your work, please cite:
   author  = {Guo, Yinghao and Lan, Wei and Chen, Wenyi and Chen, Qingfeng and Zhang, Shichao and Pan, Shirui and Zhou, Huiyu and Pan, Yi},
   journal = {ACM Computing Surveys (under review)},
   year    = {2026},
-  note    = {Companion repository: https://github.com/YOUR_GITHUB_USERNAME/Propagation-Aware-LVLM-Hallucination}
+  note    = {Companion repository: https://github.com/lanbiolab/Propagation-Aware-LVLM-Hallucination}
 }
 ~~~
 
@@ -949,7 +950,7 @@ This repository indexes work by the many authors of the cited papers. The survey
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=YOUR_GITHUB_USERNAME/Propagation-Aware-LVLM-Hallucination&type=Date)](https://star-history.com/#YOUR_GITHUB_USERNAME/Propagation-Aware-LVLM-Hallucination&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=lanbiolab/Propagation-Aware-LVLM-Hallucination&type=Date)](https://star-history.com/#lanbiolab/Propagation-Aware-LVLM-Hallucination&Date)
 
 ## License
 

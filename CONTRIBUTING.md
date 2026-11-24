@@ -24,7 +24,7 @@ Every paper is one row of a Markdown table:
 | **[Title](link)** | Venue | Year | Links |
 ```
 
-This list accompanies the survey [Hallucination in Large Vision-Language Models: A Propagation-Aware Survey](https://github.com/YOUR_GITHUB_USERNAME/Propagation-Aware-LVLM-Hallucination); the README is regenerated from the survey, so edits that add papers must follow the row format above.
+This list accompanies the survey [Hallucination in Large Vision-Language Models: A Propagation-Aware Survey](https://github.com/lanbiolab/Propagation-Aware-LVLM-Hallucination); the README is regenerated from the survey, so edits that add papers must follow the row format above.
 
 The list follows the survey's propagation-aware taxonomy, from foundations and diagnostic
 probes, through the sources of hallucination and its propagation dynamics, to benchmarks,
@@ -187,7 +187,7 @@ request so the README and the machine-readable table stay in sync.
 1. **Fork** the repository and clone your fork:
 
    ```bash
-   git clone https://github.com/YOUR_GITHUB_USERNAME/Propagation-Aware-LVLM-Hallucination.git
+   git clone https://github.com/lanbiolab/Propagation-Aware-LVLM-Hallucination.git
    cd Propagation-Aware-LVLM-Hallucination
    ```
 

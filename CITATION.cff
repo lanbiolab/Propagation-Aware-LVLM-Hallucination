@@ -11,7 +11,7 @@
 # TODO(maintainers): the public GitHub URL is not final yet, so
 # "repository-code" is intentionally omitted. Add it once the repository is
 # published, for example:
-#   repository-code: "https://github.com/YOUR_GITHUB_USERNAME/Propagation-Aware-LVLM-Hallucination"
+#   repository-code: "https://github.com/lanbiolab/Propagation-Aware-LVLM-Hallucination"
 cff-version: 1.2.0
 message: >-
   If you use this reading list or the companion survey, please cite the survey

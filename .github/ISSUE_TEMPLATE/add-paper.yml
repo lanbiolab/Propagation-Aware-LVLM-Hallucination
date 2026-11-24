@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         Thanks for helping keep this list complete! Please read
-        [CONTRIBUTING.md](https://github.com/YOUR_GITHUB_USERNAME/Propagation-Aware-LVLM-Hallucination/blob/main/CONTRIBUTING.md)
+        [CONTRIBUTING.md](https://github.com/lanbiolab/Propagation-Aware-LVLM-Hallucination/blob/main/CONTRIBUTING.md)
         before submitting: it explains the taxonomy and the exact table row format.
 
         Only suggest work that is **about hallucination in large vision-language models**

@@ -1,12 +1,12 @@
 # Repository issue configuration for GitHub's issue chooser.
 #
 # NOTE: the public repository URL is not final yet, so the links below use the
-# placeholder YOUR_GITHUB_USERNAME. Replace it once before publishing the repo.
+# placeholder lanbiolab. Replace it once before publishing the repo.
 blank_issues_enabled: false
 contact_links:
   - name: Contributing guidelines
-    url: "https://github.com/YOUR_GITHUB_USERNAME/Propagation-Aware-LVLM-Hallucination/blob/main/CONTRIBUTING.md"
+    url: "https://github.com/lanbiolab/Propagation-Aware-LVLM-Hallucination/blob/main/CONTRIBUTING.md"
     about: Read the taxonomy and the required table row format before suggesting an entry.
   - name: Questions and discussion
-    url: "https://github.com/YOUR_GITHUB_USERNAME/Propagation-Aware-LVLM-Hallucination/discussions"
+    url: "https://github.com/lanbiolab/Propagation-Aware-LVLM-Hallucination/discussions"
     about: Ask about the survey, the taxonomy, or the resource hub.
