@@ -291,33 +291,25 @@ All 54 methods, described by intervention position, mechanism, and scope.
 
 ### 7.2 Quantitative Comparison
 
-*Table 5. Performance Comparison of Representative Hallucination Mitigation Methods Across Benchmarks*
+Performance comparison of representative mitigation methods, all evaluated on LLaVA backbones under their original protocols.
 
-| Method | Year | POPE (F1 ↑) | CHAIR<sub>s</sub> (% ↓) | CHAIR<sub>i</sub> (% ↓) | AMBER (CHAIR ↓) | MME-Hall (/800 ↑) | Backbone |
+| ⚙️ Method | 📅 Year | 📈 POPE (F1 ↑) | 📉 CHAIR<sub>s</sub> (% ↓) | 📉 CHAIR<sub>i</sub> (% ↓) | 📉 AMBER (CHAIR ↓) | 📈 MME-Hall (/800 ↑) | 🧱 Backbone |
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
-| **Seed** | | | | | | | |
 | **[HA-DPO](https://arxiv.org/abs/2311.16839)** | 2023 | 82.5 | – | – | – | – | LLaVA-1.5-7B |
 | **[SENTINEL](https://arxiv.org/abs/2507.12455)** | 2025 | – | – | – | 2.9 | – | LLaVA-1.5-7B |
 | **[CAS](https://arxiv.org/abs/2605.27993)** | 2026 | 83.2 | 35.8 | 12.2 | 4.4 | – | LLaVA-1.5-7B |
-| **Path** | | | | | | | |
-| **[RUDDER-Beta](https://arxiv.org/abs/2511.10292)** | 2026 | 86.0† | 39.5 | 10.5 | – | – | LLaVA-1.5-7B |
+| **[RUDDER-Beta](https://arxiv.org/abs/2511.10292)** | 2026 | 86.0 | 39.5 | 10.5 | – | – | LLaVA-1.5-7B |
 | **[REVIS](https://arxiv.org/abs/2602.11824)** | 2026 | 83.5 | 30.0 | 14.2 | – | – | LLaVA-1.5-7B |
-| **[SeeMe](https://arxiv.org/abs/2607.04163)** | 2026 | 86.7† | – | – | – | – | LLaVA-1.5-7B |
-| **Amplification** | | | | | | | |
+| **[SeeMe](https://arxiv.org/abs/2607.04163)** | 2026 | 86.7 | – | – | – | – | LLaVA-1.5-7B |
 | **[VCD](https://arxiv.org/abs/2311.16922)** | 2024 | 81.3 | – | – | – | 604.7 | LLaVA-1.5-7B |
-| **[OPERA](https://arxiv.org/abs/2311.17911)** | 2024 | 85.4† | 44.6 | 12.8 | – | – | LLaVA-1.5-7B |
+| **[OPERA](https://arxiv.org/abs/2311.17911)** | 2024 | 85.4 | 44.6 | 12.8 | – | – | LLaVA-1.5-7B |
 | **[MaskCD](https://arxiv.org/abs/2510.02790)** | 2025 | 81.1 | 40.6 | 10.8 | 8.7 | 646.7 | LLaVA-1.5-7B |
-| **[DLC](https://arxiv.org/abs/2506.21509)** | 2025 | 79.7‡ | 38.4 | 10.8 | – | – | LLaVA-1.5-7B |
-| **Endpoint** | | | | | | | |
-| **[Woodpecker](https://arxiv.org/abs/2310.16045)** | 2024 | 80.0§ | – | – | – | 565.0 | LLaVA-v1-7B |
+| **[DLC](https://arxiv.org/abs/2506.21509)** | 2025 | 79.7 | 38.4 | 10.8 | – | – | LLaVA-1.5-7B |
+| **[Woodpecker](https://arxiv.org/abs/2310.16045)** | 2024 | 80.0 | – | – | – | 565.0 | LLaVA-v1-7B |
 | **[LURE](https://arxiv.org/abs/2310.00754)** | 2024 | – | 27.1 | 6.4 | – | – | LLaVA-v1-13B |
 | **[Volcano](https://arxiv.org/abs/2311.07362)** | 2024 | 85.7 | – | – | – | – | LLaVA-1.5-7B |
-| **Loop** | | | | | | | |
-| **[ACT](https://arxiv.org/abs/2604.00983)** | 2026 | 87.7† | 33.0 | 9.3 | 5.1 | 668.3 | LLaVA-1.5-7B |
-| **Raw LVLM** | | | | | | | |
+| **[ACT](https://arxiv.org/abs/2604.00983)** | 2026 | 87.7 | 33.0 | 9.3 | 5.1 | 668.3 | LLaVA-1.5-7B |
 | **[LLaVA-1.5-7B](https://arxiv.org/abs/2310.03744)** | 2024 | 77.1 | 50.2 | 15.4 | 9.2 | 535.0 | LLaVA-1.5-7B |
-
-*Notes. Scores report each method’s mitigated result under its original protocol (one decimal place). POPE defaults to adversarial F1 (%); † three-split mean F1, ‡ SigLIP auxiliary scorer, § resampled adversarial subset. AMBER reports free-form CHAIR (%), and MME-Hall sums the four hallucination subtasks (/800). Raw LLaVA-1.5-7B [89] results are reported from MaskCD [24].*
 
 ### 7.3 Intervention Design and Analyses
 
